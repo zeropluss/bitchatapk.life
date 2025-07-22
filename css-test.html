@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CSS Test - BitChat APK</title>
+    
+    <!-- Google Analytics -->
+    <script async src="https://www.googletagmanager.com/gtag/js?id=G-D3S49TF25G"></script>
+    <script>
+        window.dataLayer = window.dataLayer || [];
+        function gtag(){dataLayer.push(arguments);}
+        gtag('js', new Date());
+        gtag('config', 'G-D3S49TF25G');
+    </script>
+    
+    <!-- Pageview Click Analytics -->
+    <script defer data-domain="bitchatapk.life" src="https://click.pageview.click/js/script.js"></script>
+    
+    <!-- Stylesheets -->
+    <link rel="stylesheet" href="css/main.css">
+    <link rel="stylesheet" href="css/logo.css">
+    
+    <style>
+        .test-info {
+            background: rgba(255, 255, 255, 0.1);
+            border: 1px solid var(--c-accent);
+            border-radius: 10px;
+            padding: 20px;
+            margin: 20px 0;
+        }
+        
+        .color-test {
+            display: flex;
+            gap: 10px;
+            margin: 10px 0;
+        }
+        
+        .color-box {
+            width: 50px;
+            height: 50px;
+            border-radius: 5px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            color: white;
+            font-size: 12px;
+            font-weight: bold;
+        }
+        
+        .bg-dark { background: var(--c-bg-dark); }
+        .bg-darker { background: var(--c-bg-darker); }
+        .accent { background: var(--c-accent); color: black; }
+        .text { background: var(--c-text); color: black; }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <h1>CSS Test Page</h1>
+        
+        <div class="test-info">
+            <h2>CSS Variables Test</h2>
+            <p>If you can see this page with proper styling, CSS is working correctly.</p>
+            
+            <h3>Color Variables:</h3>
+            <div class="color-test">
+                <div class="color-box bg-dark">Dark</div>
+                <div class="color-box bg-darker">Darker</div>
+                <div class="color-box accent">Accent</div>
+                <div class="color-box text">Text</div>
+            </div>
+            
+            <h3>Background Test:</h3>
+            <p>This page should have a dark gradient background, not white.</p>
+        </div>
+        
+        <div class="test-info">
+            <h2>Logo Test</h2>
+            <div class="logo-container"></div>
+            <p>Above should show a circular logo with "BC" text.</p>
+        </div>
+        
+        <div class="test-info">
+            <h2>Button Test</h2>
+            <a href="#" class="btn btn-primary">Primary Button</a>
+            <a href="#" class="btn btn-secondary">Secondary Button</a>
+        </div>
+        
+        <div class="test-info">
+            <h2>Theme Test</h2>
+            <p>Current theme: <span id="current-theme">dark</span></p>
+            <button onclick="toggleTheme()" class="btn btn-secondary">Toggle Theme</button>
+        </div>
+        
+        <p><a href="/">← Back to BitChat APK Home</a></p>
+    </div>
+    
+    <script>
+        function toggleTheme() {
+            const currentTheme = document.documentElement.getAttribute('data-theme') || 'dark';
+            const newTheme = currentTheme === 'light' ? 'dark' : 'light';
+            document.documentElement.setAttribute('data-theme', newTheme);
+            document.getElementById('current-theme').textContent = newTheme;
+        }
+        
+        // Set initial theme
+        document.documentElement.setAttribute('data-theme', 'dark');
+    </script>
+</body>
+</html> 

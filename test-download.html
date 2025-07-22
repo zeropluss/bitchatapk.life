@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Test Download Links</title>
+    <style>
+        body { font-family: Arial, sans-serif; margin: 40px; }
+        .test-link { display: block; margin: 20px 0; padding: 10px; background: #f0f0f0; text-decoration: none; color: #333; }
+        .test-link:hover { background: #e0e0e0; }
+        .status { margin: 10px 0; padding: 10px; border-radius: 4px; }
+        .success { background: #d4edda; color: #155724; }
+        .error { background: #f8d7da; color: #721c24; }
+    </style>
+</head>
+<body>
+    <h1>BitChat APK Download Link Test</h1>
+    
+    <h2>Test Links:</h2>
+    
+    <a href="https://github.com/permissionlesstech/bitchat-android" class="test-link" target="_blank">
+        Test 1: GitHub Repository Main Page
+    </a>
+    
+    <a href="https://github.com/permissionlesstech/bitchat-android/releases" class="test-link" target="_blank">
+        Test 2: GitHub Releases Page
+    </a>
+    
+    <a href="https://github.com/permissionlesstech/bitchat-android/releases/latest" class="test-link" target="_blank">
+        Test 3: GitHub Latest Release
+    </a>
+    
+    <h2>Instructions:</h2>
+    <ol>
+        <li>Click each link above to test if they work</li>
+        <li>If you see a 404 error, the repository or release doesn't exist</li>
+        <li>If you see the GitHub page, the link is working</li>
+        <li>On the releases page, look for the actual APK file to download</li>
+    </ol>
+    
+    <h2>Expected Results:</h2>
+    <div class="status success">
+        ✅ Repository exists and is accessible
+    </div>
+    <div class="status success">
+        ✅ Releases page should be accessible
+    </div>
+    <div class="status success">
+        ✅ Latest release should redirect to the most recent version
+    </div>
+    
+    <h2>If Links Don't Work:</h2>
+    <div class="status error">
+        ❌ The repository might be private or the organization name might be different
+    </div>
+    <div class="status error">
+        ❌ The repository might not have any releases yet
+    </div>
+    <div class="status error">
+        ❌ The APK file might have a different name or location
+    </div>
+    
+    <p><a href="/download-direct.html">← Back to Download Page</a></p>
+    
+    <!-- Google Analytics -->
+    <script async src="https://www.googletagmanager.com/gtag/js?id=G-D3S49TF25G"></script>
+    <script>
+        window.dataLayer = window.dataLayer || [];
+        function gtag(){dataLayer.push(arguments);}
+        gtag('js', new Date());
+        gtag('config', 'G-D3S49TF25G');
+    </script>
+    
+    <!-- Pageview Click Analytics -->
+    <script defer data-domain="bitchatapk.life" src="https://click.pageview.click/js/script.js"></script>
+</body>
+</html> 

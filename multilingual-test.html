@@ -1,0 +1,250 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>BitChat APK - Multilingual Test</title>
+    <link rel="stylesheet" href="css/main.css">
+    <link rel="stylesheet" href="css/logo.css">
+    <link rel="stylesheet" href="css/language.css">
+</head>
+<body>
+    <!-- Header -->
+    <header class="header">
+        <nav class="nav container">
+            <a href="/" class="nav-logo">
+                <div class="logo-container">
+                    <span class="logo-text">BC</span>
+                </div>
+                <span class="logo-text-full">BitChat APK</span>
+            </a>
+            
+            <ul class="nav-menu">
+                <li><a href="/" class="nav-link" data-translate="nav.home">Home</a></li>
+                <li><a href="/features.html" class="nav-link" data-translate="nav.features">Features</a></li>
+                <li><a href="/download.html" class="nav-link" data-translate="nav.download">Download</a></li>
+                <li><a href="/privacy.html" class="nav-link" data-translate="nav.privacy">Privacy</a></li>
+            </ul>
+            
+            <div class="nav-toggle">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+        </nav>
+    </header>
+
+    <!-- Test Content -->
+    <section class="section">
+        <div class="container">
+            <div class="section-title fade-in">
+                <h1 data-translate="test.title">Multilingual Test Page</h1>
+                <p data-translate="test.subtitle">Test the language switching functionality</p>
+            </div>
+            
+            <div class="content-box fade-in">
+                <h2 data-translate="test.hero.title">Hero Section Test</h2>
+                <p data-translate="test.hero.subtitle">This is a test of the hero section translations.</p>
+                <div class="hero-buttons">
+                    <a href="#" class="btn btn-primary" data-translate="test.hero.download">Download BitChat APK</a>
+                    <a href="#" class="btn btn-secondary" data-translate="test.hero.learn_more">Learn More</a>
+                </div>
+            </div>
+            
+            <div class="content-box fade-in">
+                <h2 data-translate="test.features.title">Features Test</h2>
+                <p data-translate="test.features.subtitle">Testing feature section translations.</p>
+                
+                <div class="grid grid-2">
+                    <div class="card">
+                        <h3 data-translate="test.features.encryption.title">End-to-End Encryption</h3>
+                        <p data-translate="test.features.encryption.desc">Test description for encryption feature.</p>
+                    </div>
+                    <div class="card">
+                        <h3 data-translate="test.features.mesh.title">Bluetooth Mesh Networking</h3>
+                        <p data-translate="test.features.mesh.desc">Test description for mesh networking feature.</p>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="content-box fade-in">
+                <h2 data-translate="test.download.title">Download Test</h2>
+                <p data-translate="test.download.subtitle">Testing download section translations.</p>
+                
+                <div class="download-info">
+                    <div>
+                        <strong data-translate="test.download.platform">Platform:</strong>
+                        <span data-translate="test.download.platform.value">Android APK</span>
+                    </div>
+                    <div>
+                        <strong data-translate="test.download.size">Size:</strong>
+                        <span data-translate="test.download.size.value">~10 MB</span>
+                    </div>
+                </div>
+                
+                <div class="download-buttons">
+                    <a href="#" class="btn btn-primary" data-translate="test.download.button">Download BitChat APK</a>
+                    <a href="#" class="btn btn-secondary" data-translate="test.download.view_releases">View All Releases</a>
+                </div>
+            </div>
+            
+            <div class="content-box fade-in">
+                <h2 data-translate="test.instructions.title">Instructions Test</h2>
+                <p data-translate="test.instructions.subtitle">Testing instruction translations.</p>
+                
+                <ol>
+                    <li data-translate="test.instructions.step1">First step</li>
+                    <li data-translate="test.instructions.step2">Second step</li>
+                    <li data-translate="test.instructions.step3">Third step</li>
+                </ol>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <div class="footer-logo">
+                        <div class="logo-container">
+                            <span class="logo-text">BC</span>
+                        </div>
+                        <span class="logo-text-full">BitChat APK</span>
+                    </div>
+                    <p data-translate="test.footer.description">Test footer description.</p>
+                </div>
+                
+                <div class="footer-section">
+                    <h3 data-translate="test.footer.quick_links">Quick Links</h3>
+                    <ul>
+                        <li><a href="/" data-translate="test.nav.home">Home</a></li>
+                        <li><a href="/features.html" data-translate="test.nav.features">Features</a></li>
+                    </ul>
+                </div>
+            </div>
+            
+            <div class="footer-bottom">
+                <p data-translate="test.footer.copyright">&copy; 2025 BitChat APK. Test page.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- JavaScript -->
+    <script src="js/main.js"></script>
+    <script src="js/languages.js"></script>
+    
+    <!-- Google Analytics -->
+    <script async src="https://www.googletagmanager.com/gtag/js?id=G-D3S49TF25G"></script>
+    <script>
+        window.dataLayer = window.dataLayer || [];
+        function gtag(){dataLayer.push(arguments);}
+        gtag('js', new Date());
+        gtag('config', 'G-D3S49TF25G');
+    </script>
+    
+    <!-- Pageview Click Analytics -->
+    <script defer data-domain="bitchatapk.life" src="https://click.pageview.click/js/script.js"></script>
+    
+    <script>
+        // Add test translations
+        if (window.translations) {
+            // English test translations
+            window.translations.en['test.title'] = 'Multilingual Test Page';
+            window.translations.en['test.subtitle'] = 'Test the language switching functionality';
+            window.translations.en['test.hero.title'] = 'Hero Section Test';
+            window.translations.en['test.hero.subtitle'] = 'This is a test of the hero section translations.';
+            window.translations.en['test.hero.download'] = 'Download BitChat APK';
+            window.translations.en['test.hero.learn_more'] = 'Learn More';
+            window.translations.en['test.features.title'] = 'Features Test';
+            window.translations.en['test.features.subtitle'] = 'Testing feature section translations.';
+            window.translations.en['test.features.encryption.title'] = 'End-to-End Encryption';
+            window.translations.en['test.features.encryption.desc'] = 'Test description for encryption feature.';
+            window.translations.en['test.features.mesh.title'] = 'Bluetooth Mesh Networking';
+            window.translations.en['test.features.mesh.desc'] = 'Test description for mesh networking feature.';
+            window.translations.en['test.download.title'] = 'Download Test';
+            window.translations.en['test.download.subtitle'] = 'Testing download section translations.';
+            window.translations.en['test.download.platform'] = 'Platform:';
+            window.translations.en['test.download.platform.value'] = 'Android APK';
+            window.translations.en['test.download.size'] = 'Size:';
+            window.translations.en['test.download.size.value'] = '~10 MB';
+            window.translations.en['test.download.button'] = 'Download BitChat APK';
+            window.translations.en['test.download.view_releases'] = 'View All Releases';
+            window.translations.en['test.instructions.title'] = 'Instructions Test';
+            window.translations.en['test.instructions.subtitle'] = 'Testing instruction translations.';
+            window.translations.en['test.instructions.step1'] = 'First step';
+            window.translations.en['test.instructions.step2'] = 'Second step';
+            window.translations.en['test.instructions.step3'] = 'Third step';
+            window.translations.en['test.footer.description'] = 'Test footer description.';
+            window.translations.en['test.footer.quick_links'] = 'Quick Links';
+            window.translations.en['test.footer.copyright'] = '© 2025 BitChat APK. Test page.';
+            window.translations.en['test.nav.home'] = 'Home';
+            window.translations.en['test.nav.features'] = 'Features';
+            
+            // Spanish test translations
+            window.translations.es['test.title'] = 'Página de Prueba Multilingüe';
+            window.translations.es['test.subtitle'] = 'Prueba la funcionalidad de cambio de idioma';
+            window.translations.es['test.hero.title'] = 'Prueba de Sección Hero';
+            window.translations.es['test.hero.subtitle'] = 'Esta es una prueba de las traducciones de la sección hero.';
+            window.translations.es['test.hero.download'] = 'Descargar BitChat APK';
+            window.translations.es['test.hero.learn_more'] = 'Saber Más';
+            window.translations.es['test.features.title'] = 'Prueba de Características';
+            window.translations.es['test.features.subtitle'] = 'Probando traducciones de sección de características.';
+            window.translations.es['test.features.encryption.title'] = 'Encriptación de Extremo a Extremo';
+            window.translations.es['test.features.encryption.desc'] = 'Descripción de prueba para característica de encriptación.';
+            window.translations.es['test.features.mesh.title'] = 'Redes de Malla Bluetooth';
+            window.translations.es['test.features.mesh.desc'] = 'Descripción de prueba para característica de red de malla.';
+            window.translations.es['test.download.title'] = 'Prueba de Descarga';
+            window.translations.es['test.download.subtitle'] = 'Probando traducciones de sección de descarga.';
+            window.translations.es['test.download.platform'] = 'Plataforma:';
+            window.translations.es['test.download.platform.value'] = 'APK Android';
+            window.translations.es['test.download.size'] = 'Tamaño:';
+            window.translations.es['test.download.size.value'] = '~10 MB';
+            window.translations.es['test.download.button'] = 'Descargar BitChat APK';
+            window.translations.es['test.download.view_releases'] = 'Ver Todas las Versiones';
+            window.translations.es['test.instructions.title'] = 'Prueba de Instrucciones';
+            window.translations.es['test.instructions.subtitle'] = 'Probando traducciones de instrucciones.';
+            window.translations.es['test.instructions.step1'] = 'Primer paso';
+            window.translations.es['test.instructions.step2'] = 'Segundo paso';
+            window.translations.es['test.instructions.step3'] = 'Tercer paso';
+            window.translations.es['test.footer.description'] = 'Descripción de prueba del pie de página.';
+            window.translations.es['test.footer.quick_links'] = 'Enlaces Rápidos';
+            window.translations.es['test.footer.copyright'] = '© 2025 BitChat APK. Página de prueba.';
+            window.translations.es['test.nav.home'] = 'Inicio';
+            window.translations.es['test.nav.features'] = 'Características';
+            
+            // German test translations
+            window.translations.de['test.title'] = 'Mehrsprachige Testseite';
+            window.translations.de['test.subtitle'] = 'Testen Sie die Sprachumschaltfunktion';
+            window.translations.de['test.hero.title'] = 'Hero-Bereich Test';
+            window.translations.de['test.hero.subtitle'] = 'Dies ist ein Test der Hero-Bereich-Übersetzungen.';
+            window.translations.de['test.hero.download'] = 'BitChat APK herunterladen';
+            window.translations.de['test.hero.learn_more'] = 'Mehr erfahren';
+            window.translations.de['test.features.title'] = 'Funktionen Test';
+            window.translations.de['test.features.subtitle'] = 'Testen der Funktionsbereich-Übersetzungen.';
+            window.translations.de['test.features.encryption.title'] = 'Ende-zu-Ende-Verschlüsselung';
+            window.translations.de['test.features.encryption.desc'] = 'Testbeschreibung für Verschlüsselungsfunktion.';
+            window.translations.de['test.features.mesh.title'] = 'Bluetooth-Mesh-Netzwerke';
+            window.translations.de['test.features.mesh.desc'] = 'Testbeschreibung für Mesh-Netzwerkfunktion.';
+            window.translations.de['test.download.title'] = 'Download Test';
+            window.translations.de['test.download.subtitle'] = 'Testen der Download-Bereich-Übersetzungen.';
+            window.translations.de['test.download.platform'] = 'Plattform:';
+            window.translations.de['test.download.platform.value'] = 'Android APK';
+            window.translations.de['test.download.size'] = 'Größe:';
+            window.translations.de['test.download.size.value'] = '~10 MB';
+            window.translations.de['test.download.button'] = 'BitChat APK herunterladen';
+            window.translations.de['test.download.view_releases'] = 'Alle Versionen anzeigen';
+            window.translations.de['test.instructions.title'] = 'Anweisungen Test';
+            window.translations.de['test.instructions.subtitle'] = 'Testen der Anweisungsübersetzungen.';
+            window.translations.de['test.instructions.step1'] = 'Erster Schritt';
+            window.translations.de['test.instructions.step2'] = 'Zweiter Schritt';
+            window.translations.de['test.instructions.step3'] = 'Dritter Schritt';
+            window.translations.de['test.footer.description'] = 'Test-Footer-Beschreibung.';
+            window.translations.de['test.footer.quick_links'] = 'Schnelllinks';
+            window.translations.de['test.footer.copyright'] = '© 2025 BitChat APK. Testseite.';
+            window.translations.de['test.nav.home'] = 'Startseite';
+            window.translations.de['test.nav.features'] = 'Funktionen';
+        }
+    </script>
+</body>
+</html> 
