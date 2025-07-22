@@ -1,0 +1,9 @@
+# PNG favicon file - Binary format
+# This is a placeholder for the actual PNG file
+# The actual file should be created from the SVG using an image converter
+# Size: 32x32 pixels
+# Format: PNG
+# 
+# To create the actual PNG file:
+# 1. Convert favicon-circle.svg to PNG at 32x32 pixels
+# 2. Place the binary file in the root directory 
