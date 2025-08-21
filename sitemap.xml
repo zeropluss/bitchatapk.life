@@ -63,9 +63,27 @@
     </url>
     <url>
         <loc>https://bitchatapk.life/blog</loc>
-        <lastmod>2025-07-22</lastmod>
+        <lastmod>2025-08-21</lastmod>
         <changefreq>weekly</changefreq>
         <priority>0.6</priority>
+    </url>
+    <url>
+        <loc>https://bitchatapk.life/blog/bluetooth-mesh-future-offline-communication.html</loc>
+        <lastmod>2025-08-21</lastmod>
+        <changefreq>monthly</changefreq>
+        <priority>0.7</priority>
+    </url>
+    <url>
+        <loc>https://bitchatapk.life/blog/end-to-end-encryption-messaging-privacy-guide.html</loc>
+        <lastmod>2025-08-21</lastmod>
+        <changefreq>monthly</changefreq>
+        <priority>0.7</priority>
+    </url>
+    <url>
+        <loc>https://bitchatapk.life/blog/secure-communication-best-practices-digital-age.html</loc>
+        <lastmod>2025-08-21</lastmod>
+        <changefreq>monthly</changefreq>
+        <priority>0.7</priority>
     </url>
     <url>
         <loc>https://bitchatapk.life/about</loc>
