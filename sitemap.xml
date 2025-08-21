@@ -68,14 +68,26 @@
         <priority>0.6</priority>
     </url>
     <url>
+        <loc>https://bitchatapk.life/about</loc>
+        <lastmod>2025-08-21</lastmod>
+        <changefreq>monthly</changefreq>
+        <priority>0.8</priority>
+    </url>
+    <url>
+        <loc>https://bitchatapk.life/contact</loc>
+        <lastmod>2025-08-21</lastmod>
+        <changefreq>monthly</changefreq>
+        <priority>0.7</priority>
+    </url>
+    <url>
         <loc>https://bitchatapk.life/privacy</loc>
-        <lastmod>2025-07-22</lastmod>
+        <lastmod>2025-08-21</lastmod>
         <changefreq>yearly</changefreq>
         <priority>0.4</priority>
     </url>
     <url>
         <loc>https://bitchatapk.life/terms</loc>
-        <lastmod>2025-07-22</lastmod>
+        <lastmod>2025-08-21</lastmod>
         <changefreq>yearly</changefreq>
         <priority>0.4</priority>
     </url>
